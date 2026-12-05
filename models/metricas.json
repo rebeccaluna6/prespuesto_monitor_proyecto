@@ -1,0 +1,83 @@
+{
+  "accuracy": 0.8252931769722814,
+  "accuracy_percent": 82.53,
+  "rows_total": 150080,
+  "rows_train": 120064,
+  "rows_test": 30016,
+  "labels": [
+    "Rezago",
+    "En rango",
+    "Avance alto"
+  ],
+  "class_distribution": {
+    "Rezago": 0.564,
+    "En rango": 0.2456,
+    "Avance alto": 0.1904
+  },
+  "classification_report": {
+    "Rezago": {
+      "precision": 0.8435702658708627,
+      "recall": 0.9183649359087955,
+      "f1-score": 0.8793800729658644,
+      "support": 16929.0
+    },
+    "En rango": {
+      "precision": 0.7607023654041504,
+      "recall": 0.7111653778320445,
+      "f1-score": 0.7351002664422942,
+      "support": 7371.0
+    },
+    "Avance alto": {
+      "precision": 0.8483493077742279,
+      "recall": 0.696815955213436,
+      "f1-score": 0.7651522428200941,
+      "support": 5716.0
+    },
+    "accuracy": 0.8252931769722814,
+    "macro avg": {
+      "precision": 0.8175406463497469,
+      "recall": 0.775448756318092,
+      "f1-score": 0.7932108607427509,
+      "support": 30016.0
+    },
+    "weighted avg": {
+      "precision": 0.8241305573547213,
+      "recall": 0.8252931769722814,
+      "f1-score": 0.8221968130045617,
+      "support": 30016.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      15547,
+      1010,
+      372
+    ],
+    [
+      1789,
+      5242,
+      340
+    ],
+    [
+      1094,
+      639,
+      3983
+    ]
+  ],
+  "target_note": "Project-defined bands based on monto_pagado / monto_modificado; not official SHCP categories.",
+  "features": [
+    "entidad_federativa",
+    "desc_ramo",
+    "desc_gpo_funcional",
+    "desc_funcion",
+    "desc_capitulo",
+    "desc_tipogasto",
+    "tipo_gasto",
+    "monto_aprobado",
+    "monto_modificado",
+    "monto_aprobado_mensual",
+    "monto_modificado_mensual"
+  ],
+  "random_state": 42,
+  "test_size": 0.2
+}
